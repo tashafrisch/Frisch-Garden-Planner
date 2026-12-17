@@ -1,0 +1,48 @@
+---
+title: "Methods and Data"
+---
+
+## What this site does
+
+This site turns a table of vegetable crop data into garden bed layouts. For a chosen set of crops and a bed size, it divides the bed into strips, fits as many plants as spacing allows, and places companion crops next to each other. Each square on a map is the space one plant needs, drawn to scale.
+
+## Data
+
+The crop table has 12 crops with spacing (minimum and maximum, in inches), days to harvest, season, sun needs, companion crops and crops to avoid. Soil notes are in a separate table.
+
+**Sources** (accessed December 2026):
+
+- Companion and avoid lists: [foodstudies.org, Planning a Garden](https://foodstudies.org/planning-a-garden/)
+- Spacing, season and days to harvest: [CSU Extension Vegetable Planting Guide](https://extension.colostate.edu/resource/vegetable-planting-guide/)
+- Average frost dates (Fort Collins, CO): [Almanac frost dates](https://www.almanac.com/gardening/frostdates/CO/Fort%20Collins)
+- Planting times: [fill in after checking against the CSU guide]
+- Soil notes: [fill in your source, or say they are general guidelines]
+
+
+## How the layout works
+
+1. The chosen crops are ordered so companions sit next to each other.
+2. The bed width is split into equal strips, one per crop.
+3. In each strip, the number of plants is how many fit using the crop's spacing.
+4. If a strip is too narrow for a crop, that crop is left out of the map.
+5. Crops that list each other as ones to avoid are flagged in a warning note under the map.
+
+## How the planting calendar works
+
+The calendar is built from each crop's days to harvest and a typical planting time, measured in weeks before or after the average last spring frost. A bar runs from the planting date to the harvest date. Warm-season crops that would not finish before the average first fall frost are flagged in red. The frost dates used are May 7 and October 2, from https://www.almanac.com/gardening/frostdates/CO/Fort%20Collins.
+
+## Limitations
+
+- Companion planting guidance comes from extension and gardening references, not controlled experiments, so the evidence for many pairings is limited.
+- The bad-neighbor warning applies to any two chosen crops, even if the layout does not place them in neighboring strips. A crop is flagged if either one lists the other as one to avoid.
+- Companions are placed side by side using a simple ordering rule (each crop is followed by a companion if one is available), not an optimized arrangement.
+- Strips are equal width, so large crops like squash may not fit in small beds and are left out of the map with a warning.
+- Each map shows plants in a regular grid, so it simplifies how real beds are interplanted (for example, corn, beans and squash grown together).
+- Garlic is left out of the planting calendar because it is normally planted in the fall, which does not fit a single spring-to-harvest timeline.
+- Planting times are typical values relative to the average last frost. Actual timing depends on the year's weather, soil temperature and local conditions.
+- Soil notes are general guidelines. A soil test is the best way to know what a garden needs.
+- Spacing and timing values were not adjusted for local microclimate or elevation.
+
+## Possible improvements
+
+Strip widths proportional to plant size, interactive crop selection, a calendar that includes fall-planted crops like garlic, and soil recommendations based on real soil test data.

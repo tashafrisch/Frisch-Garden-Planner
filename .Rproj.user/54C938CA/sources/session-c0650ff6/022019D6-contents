@@ -1,0 +1,13 @@
+crop,spacing_min_in,spacing_max_in,days_to_harvest,season,companions,avoid,sun
+tomato,18,36,65,warm,carrot;cucumber;onion;pepper,corn,full
+carrot,2,3,70,cool,bean;lettuce;onion;pea;pepper;radish;tomato,none,partial
+onion,4,6,110,cool,carrot;lettuce;pepper;tomato,bean;pea,full
+lettuce,7,9,60,cool,carrot;onion;radish,none,shade
+radish,2,3,30,cool,bean;carrot;cucumber;lettuce;pea,none,partial
+pea,4,6,65,cool,bean;carrot;corn;cucumber;radish,garlic;onion,partial
+bean,6,6,60,warm,corn;squash;carrot;cucumber;radish,garlic;onion,full
+pepper,15,18,70,warm,carrot;onion;tomato,none,full
+squash,36,48,50,warm,corn,none,full
+corn,12,30,75,warm,bean;cucumber;squash;pea,tomato,full
+garlic,4,6,110,cool,lettuce;tomato;pepper;carrot,pea;bean,full
+cucumber,24,36,55,warm,bean;corn;pea;radish;tomato,none,full

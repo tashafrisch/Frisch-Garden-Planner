@@ -1,0 +1,13 @@
+---
+title: "Final Project"
+---
+
+---
+title: "Zone 5b Garden Planner"
+---
+
+For my final assignment, I decided to use vegetable crop data that I compiled from the CSU master gardener extension and various other sources to help home farmers dictate how to set up a successful crop bed. I came up with this idea because my mom has assigned me to take over our veggie boxes at home, so that is why there is a specific size.
+
+To have a successful vegetable bed you need to balance how much room each plant needs, which crops help each other, and what the soil needs. This site turns a table of crop data into layout maps and soil notes for zone 5b.
+
+Explore the [example gardens](gardens.qmd), or read about the data and method on the [Methods page](methods.qmd).
