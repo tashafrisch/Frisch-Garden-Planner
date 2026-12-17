@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "Methods and Data",
+    "section": "",
+    "text": "This site turns a table of vegetable crop data into garden bed layouts. For a chosen set of crops and a bed size, it divides the bed into strips, fits as many plants as spacing allows, and places companion crops next to each other. Each square on a map is the space one plant needs, drawn to scale."
+  },
+  {
+    "objectID": "methods.html#what-this-site-does",
+    "href": "methods.html#what-this-site-does",
+    "title": "Methods and Data",
+    "section": "",
+    "text": "This site turns a table of vegetable crop data into garden bed layouts. For a chosen set of crops and a bed size, it divides the bed into strips, fits as many plants as spacing allows, and places companion crops next to each other. Each square on a map is the space one plant needs, drawn to scale."
+  },
+  {
+    "objectID": "methods.html#data",
+    "href": "methods.html#data",
+    "title": "Methods and Data",
+    "section": "Data",
+    "text": "Data\nThe crop table has 12 crops with spacing (minimum and maximum, in inches), days to harvest, season, sun needs, companion crops and crops to avoid. Soil notes are in a separate table.\nSources (accessed December 2026):\n\nCompanion and avoid lists: foodstudies.org, Planning a Garden\nSpacing, season and days to harvest: CSU Extension Vegetable Planting Guide\nAverage frost dates (Fort Collins, CO): Almanac frost dates\nPlanting times: [fill in after checking against the CSU guide]\nSoil notes: [fill in your source, or say they are general guidelines]"
+  },
+  {
+    "objectID": "methods.html#how-the-layout-works",
+    "href": "methods.html#how-the-layout-works",
+    "title": "Methods and Data",
+    "section": "How the layout works",
+    "text": "How the layout works\n\nThe chosen crops are ordered so companions sit next to each other.\nThe bed width is split into equal strips, one per crop.\nIn each strip, the number of plants is how many fit using the crop’s spacing.\nIf a strip is too narrow for a crop, that crop is left out of the map.\nCrops that list each other as ones to avoid are flagged in a warning note under the map."
+  },
+  {
+    "objectID": "methods.html#how-the-planting-calendar-works",
+    "href": "methods.html#how-the-planting-calendar-works",
+    "title": "Methods and Data",
+    "section": "How the planting calendar works",
+    "text": "How the planting calendar works\nThe calendar is built from each crop’s days to harvest and a typical planting time, measured in weeks before or after the average last spring frost. A bar runs from the planting date to the harvest date. Warm-season crops that would not finish before the average first fall frost are flagged in red. The frost dates used are May 7 and October 2, from https://www.almanac.com/gardening/frostdates/CO/Fort%20Collins."
+  },
+  {
+    "objectID": "methods.html#limitations",
+    "href": "methods.html#limitations",
+    "title": "Methods and Data",
+    "section": "Limitations",
+    "text": "Limitations\n\nCompanion planting guidance comes from extension and gardening references, not controlled experiments, so the evidence for many pairings is limited.\nThe bad-neighbor warning applies to any two chosen crops, even if the layout does not place them in neighboring strips. A crop is flagged if either one lists the other as one to avoid.\nCompanions are placed side by side using a simple ordering rule (each crop is followed by a companion if one is available), not an optimized arrangement.\nStrips are equal width, so large crops like squash may not fit in small beds and are left out of the map with a warning.\nEach map shows plants in a regular grid, so it simplifies how real beds are interplanted (for example, corn, beans and squash grown together).\nGarlic is left out of the planting calendar because it is normally planted in the fall, which does not fit a single spring-to-harvest timeline.\nPlanting times are typical values relative to the average last frost. Actual timing depends on the year’s weather, soil temperature and local conditions.\nSoil notes are general guidelines. A soil test is the best way to know what a garden needs.\nSpacing and timing values were not adjusted for local microclimate or elevation."
+  },
+  {
+    "objectID": "methods.html#possible-improvements",
+    "href": "methods.html#possible-improvements",
+    "title": "Methods and Data",
+    "section": "Possible improvements",
+    "text": "Possible improvements\nStrip widths proportional to plant size, interactive crop selection, a calendar that includes fall-planted crops like garlic, and soil recommendations based on real soil test data."
+  },
+  {
+    "objectID": "gardens.html",
+    "href": "gardens.html",
+    "title": "Example Gardens",
+    "section": "",
+    "text": "Each map shows a bed from above. Every square is the space one plant needs, drawn to scale, and companion crops are placed side by side. These are example layouts; the functions behind them are in the Methods page."
+  },
+  {
+    "objectID": "gardens.html#salsa-garden",
+    "href": "gardens.html#salsa-garden",
+    "title": "Example Gardens",
+    "section": "Salsa garden",
+    "text": "Salsa garden\nTomato, pepper, onion and garlic are all companions, so they sit next to each other. This is an 8 ft by 8 ft bed.\n\n\n\n\n\n\n\n\n\nSoil notes\n\n\n\n\n\n\n\n\n\ncrop\nsoil_note\n\n\n\n\ntomato\nHeavy feeder. Compost plus a balanced fertilizer. Steady calcium and even watering help prevent blossom end rot.\n\n\npepper\nModerate feeder. Compost. Too much nitrogen reduces fruit.\n\n\nonion\nNeeds nitrogen early in the season and steady moisture.\n\n\ngarlic\nNeeds well-drained soil with compost. Nitrogen in spring. Stop feeding before bulbs form.\n\n\n\n\n\nPlanting calendar\n\n\n\n\n\n\n\n\n\nNo bad neighbors among these crops. ## Salad bed\nA compact 4 ft by 6 ft bed of quick, cool-season crops.\n\n\n\n\n\n\n\n\n\nSoil notes\n\n\n\n\n\ncrop\nsoil_note\n\n\n\n\nlettuce\nLight feeder. Compost and some nitrogen for leafy growth.\n\n\ncarrot\nNeeds loose soil. Avoid fresh manure and extra nitrogen.\n\n\nradish\nLight feeder. Loose soil and even moisture matter most.\n\n\nonion\nNeeds nitrogen early in the season and steady moisture.\n\n\n\n\n\nPlanting calendar\n\n\n\n\n\n\n\n\n\nNo bad neighbors among these crops. ## Corn, bean and squash bed\nA 10 ft by 10 ft bed of crops that traditionally grow together. The real thing interplants them, while this map simplifies it into strips.\n\n\n\n\n\n\n\n\n\nSoil notes\n\n\n\n\n\n\n\n\n\ncrop\nsoil_note\n\n\n\n\ncorn\nHeavy nitrogen feeder. Add nitrogen when plants are knee high.\n\n\nbean\nLegume that fixes its own nitrogen. Phosphorus and potassium matter more.\n\n\nsquash\nHeavy feeder. Lots of compost.\n\n\n\n\n\nPlanting calendar\n\n\n\n\n\n\n\n\n\nNo bad neighbors among these crops.\nThese soil notes are general guidelines. A soil test is the best way to know what your garden actually needs."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Zone 5b Garden Planner",
+    "section": "",
+    "text": "For my final assignment, I decided to use vegetable crop data that I compiled from the CSU master gardener extension and various other sources to help home farmers dictate how to set up a successful crop bed. I came up with this idea because my mom has assigned me to take over our veggie boxes at home, so that is why there is a specific size.\nTo have a successful vegetable bed you need to balance how much room each plant needs, which crops help each other, and what the soil needs. This site turns a table of crop data into layout maps and soil notes for zone 5b.\nExplore the example gardens, or read about the data and method on the Methods page."
+  }
+]
